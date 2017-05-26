@@ -9,11 +9,11 @@ You can find out if you have Nvidia gpu by using command: *lspci | grep -i nvidi
 First step was to install latest updates using following commands:
 *sudo apt-get update* and *sudo apt-get upgrade*
 
-After that, you need to download installation packet for CUDA (Site shows commands needed to install selected package) from [Nvidia cuda toolkit](https://developer.nvidia.com/cuda-downloads "CUDA Toolkit").
+After that, you need to download installation packet for CUDA (Site shows commands needed to install selected package) from [Nvidia CUDA downloads](https://developer.nvidia.com/cuda-downloads "CUDA Toolkit Downloads").
 More specific installation guides can be found from [Nvidia CUDA installation guide](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/#introduction "CUDA installation guide").
 
 You also need Nvidia's gpu drivers, usually you can check if you have Nvidia gpu driver installed by running command *sudo nvidia-smi*.
-Latest NVIDIA drivers can be downloaded from [Nvidia drivers](http://www.nvidia.com/Download/index.aspx?lang=en-us "Nvidia drivers").
+Latest NVIDIA drivers can be downloaded from [Nvidia drivers page](http://www.nvidia.com/Download/index.aspx?lang=en-us "Nvidia drivers").
 
 #### Command for tensorflow installation, using pip(3)
 
