@@ -1,4 +1,4 @@
 Welcome to the AIScouts wiki!
 
 [Installation Guides](Installation)   
-[CarControl](CarControl-script-usage-manual)
+[Car Control](CarControl-script-usage-manual)
